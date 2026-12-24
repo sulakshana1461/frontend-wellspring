@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useCounterPortalLogic, printReceiptDocument, formatDisplaySriLankaPhone } from './counterLogic';
 import IsoDateInput from './IsoDateInput';
+import ChristmasSnowfall from './ChristmasSnowfall';
 import { getSriLankaTodayString } from './dateUtils';
 import './DoctorPortal.css';
 import './CounterPortal.css';
@@ -217,6 +218,7 @@ export default function CounterPortal() {
     <div className={`doctor-portal-wrapper theme-${activeTheme}`}>
       {/* TOP HEADER BAR WITH LIVE SRI LANKA CLOCK */}
       <header className="doc-topbar" style={{ padding: '0 28px' }}>
+        <ChristmasSnowfall variant="header" />
         <div className="doc-topbar-left">
           <Link to="/" className="doc-back-btn">
             ← Home

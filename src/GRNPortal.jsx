@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useGRNLogic } from './grnLogic';
+import ChristmasSnowfall from './ChristmasSnowfall';
 import './DoctorPortal.css'; // Reusing standard UI styles
 
 export default function GRNPortal() {
@@ -42,6 +43,7 @@ export default function GRNPortal() {
   return (
     <div className="doctor-portal-wrapper theme-teal">
       <header className="doc-topbar" style={{ padding: '0 28px' }}>
+        <ChristmasSnowfall variant="header" />
         <div className="doc-topbar-left">
           <Link to="/" className="doc-back-btn">← Home</Link>
           <div className="topbar-divider"></div>

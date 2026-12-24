@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import './DoctorDailyLog.css';
 import IsoDateInput from './IsoDateInput';
+import ChristmasSnowfall from './ChristmasSnowfall';
 import {
   useDoctorPortalLogic,
   DOCTOR_THEMES,
@@ -182,6 +183,7 @@ export default function DoctorPortal() {
   return (
     <div className={`doctor-portal-wrapper theme-${activeTheme}`}>
       <header className="doc-topbar">
+        <ChristmasSnowfall variant="header" />
         <div className="doc-topbar-left">
           <Link to="/" className="doc-back-btn">← Home</Link>
           <div className="topbar-divider"></div>

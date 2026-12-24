@@ -2,6 +2,7 @@ import { useState, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { useAdminPortalLogic } from './adminLogic';
 import IsoDateInput from './IsoDateInput';
+import ChristmasSnowfall from './ChristmasSnowfall';
 import { AreaChart, Area, BarChart, Bar, PieChart, Pie, Cell, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
 import './DoctorPortal.css'; 
 import './AdminPortal.css';
@@ -88,6 +89,7 @@ export default function AdminPortal() {
   return (
     <div className="admin-portal-wrapper">
       <header className="admin-topbar">
+        <ChristmasSnowfall variant="header" />
         <div className="admin-brand-group">
           <Link to="/" style={{ textDecoration: 'none' }}><span className="admin-logo-text">Wellspring</span></Link>
           <span className="admin-badge">Admin Analytics</span>

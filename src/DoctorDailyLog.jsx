@@ -5,6 +5,7 @@ import { API_BASE } from './apiConfig';
 import { calculateAge, formatClearDate } from './doctorLogic';
 import { getSriLankaTodayString, parseStrictIsoDate, shiftIsoDate } from './dateUtils';
 import IsoDateInput from './IsoDateInput';
+import ChristmasSnowfall from './ChristmasSnowfall';
 import './DoctorPortal.css';
 import './AdminPortal.css';
 import './DoctorDailyLog.css';
@@ -196,6 +197,7 @@ export default function DoctorDailyLog() {
 
       {/* TOP HEADER BAR (MATCHING ADMIN & DOCTOR PORTAL) */}
       <header className="doc-log-topbar">
+        <ChristmasSnowfall variant="header" />
         <div className="doc-log-brand-group">
           <Link to="/" style={{ textDecoration: 'none' }}>
             <span className="doc-log-logo-script">Wellspring</span>

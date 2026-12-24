@@ -12,6 +12,7 @@
 }
 
 .queue-display-header {
+  position: relative;
   padding: 30px 40px;
   border-bottom: 4px solid #166534;
   display: flex;

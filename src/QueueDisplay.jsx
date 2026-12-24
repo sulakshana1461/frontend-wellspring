@@ -1,4 +1,5 @@
 import { useQueueDisplayLogic } from './queueDisplayLogic';
+import ChristmasSnowfall from './ChristmasSnowfall';
 import './QueueDisplay.css';
 
 export default function QueueDisplay() {
@@ -9,6 +10,7 @@ export default function QueueDisplay() {
       {error && <div className="queue-error-banner">{error}</div>}
       
       <header className="queue-display-header">
+        <ChristmasSnowfall variant="header" />
         <h1 className="queue-display-title">Doctor Consultation</h1>
         <div className="queue-display-count">
           WAITING: {activeWaitingQueue.length}
