@@ -1,0 +1,79 @@
+/* Subtle Christmas Snowfall Overlay (Front Page Only) */
+.christmas-snow-layer {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1050;
+}
+
+.christmas-flake {
+  position: absolute;
+  top: -24px;
+  user-select: none;
+  will-change: transform;
+  animation:
+    christmas-snow-fall var(--snow-duration, 14s) linear var(--snow-delay, 0s) infinite;
+}
+
+.christmas-flake.flake-dot {
+  border-radius: 50%;
+}
+
+.christmas-flake.flake-crystal {
+  line-height: 1;
+}
+
+/* Light theme: frosted icy-blue flakes visible on crisp white/slate backgrounds */
+.snow-theme-light .flake-dot {
+  background: radial-gradient(circle at 35% 35%, #ffffff 0%, #7dd3fc 65%, rgba(14, 165, 233, 0.45) 100%);
+  box-shadow: 0 0 6px rgba(14, 165, 233, 0.28);
+}
+
+.snow-theme-light .flake-crystal {
+  color: #38bdf8;
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.9), 0 0 10px rgba(56, 189, 248, 0.35);
+}
+
+/* Dark theme: crisp winter white flakes with soft icy glow */
+.snow-theme-dark .flake-dot {
+  background: radial-gradient(circle at 35% 35%, #ffffff 0%, #e0f2fe 70%, rgba(186, 230, 253, 0.35) 100%);
+  box-shadow: 0 0 7px rgba(186, 230, 253, 0.55);
+}
+
+.snow-theme-dark .flake-crystal {
+  color: #e0f2fe;
+  text-shadow: 0 0 8px rgba(186, 230, 253, 0.65);
+}
+
+@keyframes christmas-snow-fall {
+  0% {
+    transform: translate3d(0, -5vh, 0) rotate(0deg);
+  }
+  25% {
+    transform: translate3d(var(--snow-sway, 20px), 25vh, 0) rotate(90deg);
+  }
+  50% {
+    transform: translate3d(0, 52vh, 0) rotate(180deg);
+  }
+  75% {
+    transform: translate3d(calc(var(--snow-sway, 20px) * -0.7), 78vh, 0) rotate(270deg);
+  }
+  100% {
+    transform: translate3d(0, 108vh, 0) rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .christmas-snow-layer {
+    display: none;
+  }
+}
+
+@media print {
+  .christmas-snow-layer {
+    display: none;
+  }
+}

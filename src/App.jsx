@@ -8,6 +8,7 @@ import CounterPortal from './CounterPortal';
 import AdminPortal from './AdminPortal';
 import GRNPortal from './GRNPortal';
 import QueueDisplay from './QueueDisplay';
+import ChristmasSnowfall from './ChristmasSnowfall';
 
 // Top Navigation Bar (Deep Medical Blue with Theme Switcher)
 const TopNavbar = ({ currentTime, theme, toggleTheme }) => (
@@ -104,6 +105,7 @@ const HomePage = () => {
 
   return (
     <div className={`homepage-wrapper theme-${theme}`}>
+      <ChristmasSnowfall theme={theme} />
       <TopNavbar
         currentTime={currentTime}
         theme={theme}
